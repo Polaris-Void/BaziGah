@@ -15,6 +15,9 @@ BaziGah (بازی‌گاه — “house of play”) packs twenty-seven bite-size
 [![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy--permissions)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#how-it-works)
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
+[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
+
+**▶ [Play online](https://polaris-void.github.io/BaziGah/)** · **⬇ [Download BaziGah.html (v5)](https://github.com/Polaris-Void/BaziGah/releases/download/v5/BaziGah.html)** · [The 27 games](#the-27-games) · [Features](#features) · [Run it](#run-it)
 
 </div>
 
@@ -26,15 +29,18 @@ BaziGah (بازی‌گاه — “house of play”) packs twenty-seven bite-size
 
 A game collection usually drags an ecosystem behind it: a store, an account, a framework, a server for scores — and the day any of those dies, the games die with it. BaziGah takes the opposite bet: one file, checked into git, that *is* the arcade.
 
-| | A typical web game site | BaziGah |
-| :--- | :--- | :--- |
-| Internet | needed on every visit | never — everything is inside the file |
-| Installation | account, store, or a build pipeline | double-click one file |
-| Games | whatever the server still hosts | all 27, forever, in the file |
-| Persian | absent, or a machine-translated afterthought | native RTL, Persian names, digits and search |
-| Records | on somebody else's server | only on your device |
-| Privacy | analytics by default | network requests are blocked by the file's own CSP |
-| Lifespan | dies with its server | runs as long as browsers do |
+<table width="100%">
+<thead><tr><th align="left"></th><th align="left">A typical web game site</th><th align="left">BaziGah</th></tr></thead>
+<tbody>
+<tr><td align="left">Internet</td><td align="left">needed on every visit</td><td align="left">never — everything is inside the file</td></tr>
+<tr><td align="left">Installation</td><td align="left">account, store, or a build pipeline</td><td align="left">double-click one file</td></tr>
+<tr><td align="left">Games</td><td align="left">whatever the server still hosts</td><td align="left">all 27, forever, in the file</td></tr>
+<tr><td align="left">Persian</td><td align="left">absent, or a machine-translated afterthought</td><td align="left">native RTL, Persian names, digits and search</td></tr>
+<tr><td align="left">Records</td><td align="left">on somebody else&#x27;s server</td><td align="left">only on your device</td></tr>
+<tr><td align="left">Privacy</td><td align="left">analytics by default</td><td align="left">network requests are blocked by the file&#x27;s own CSP</td></tr>
+<tr><td align="left">Lifespan</td><td align="left">dies with its server</td><td align="left">runs as long as browsers do</td></tr>
+</tbody></table>
+
 
 Put `index.html` on a flash drive, e-mail it to yourself, bury it in an archive for a decade — open it, and the arcade lights up.
 
@@ -65,55 +71,70 @@ Put `index.html` on a flash drive, e-mail it to yourself, bury it in an archive 
 
 ### Arithmetic
 
-| Game | What you do | Difficulty |
-| :--- | :--- | :--- |
-| **Magic Eleven** | Master the ×11 trick, then race the clock | ●○○ |
-| **Multiplication Hero** | Sixty seconds of times-table glory | ●○○ |
-| **Factor Tree** | Break composite numbers into prime factors, branch by branch | ●●○ |
-| **Prime or Composite?** | Judge each number fast — prime, or composite with hidden factors? | ●○○ |
+<table width="100%">
+<thead><tr><th align="left">Game</th><th align="left">What you do</th><th align="left">Difficulty</th></tr></thead>
+<tbody>
+<tr><td align="left"><strong>Magic Eleven</strong></td><td align="left">Master the ×11 trick, then race the clock</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Multiplication Hero</strong></td><td align="left">Sixty seconds of times-table glory</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Factor Tree</strong></td><td align="left">Break composite numbers into prime factors, branch by branch</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Prime or Composite?</strong></td><td align="left">Judge each number fast — prime, or composite with hidden factors?</td><td align="center">●○○</td></tr>
+</tbody></table>
+
 
 ### Geometry
 
-| Game | What you do | Difficulty |
-| :--- | :--- | :--- |
-| **Detective Angles** | Solve 24 angle mysteries across 6 chapters and restart the city clock | ●●○ |
-| **Geometry Flight Academy** | Fly through 6 stations and collect a crystal at each one | ●●○ |
-| **Quad Quest Workshop** | Build quadrilaterals with sliders and watch the workshop name them live | ●●○ |
-| **Symmetry Lab** | Fold shapes along mirror lines and spin them around their centre | ●●○ |
-| **Perimeter & Area Land** | Measure rectangles, triangles, trapezoids and circles — or build your own | ●○○ |
-| **Quadrilateral Family Tree** | See how squares, rectangles, rhombuses and kites are all related | ●●○ |
-| **Transversal Lab** | Tilt the transversal and watch all eight angles change together | ●●○ |
-| **Triangle Angle Lab** | Drag the corners and watch the angles always add to 180° | ●●○ |
+<table width="100%">
+<thead><tr><th align="left">Game</th><th align="left">What you do</th><th align="left">Difficulty</th></tr></thead>
+<tbody>
+<tr><td align="left"><strong>Detective Angles</strong></td><td align="left">Solve 24 angle mysteries across 6 chapters and restart the city clock</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Geometry Flight Academy</strong></td><td align="left">Fly through 6 stations and collect a crystal at each one</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Quad Quest Workshop</strong></td><td align="left">Build quadrilaterals with sliders and watch the workshop name them live</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Symmetry Lab</strong></td><td align="left">Fold shapes along mirror lines and spin them around their centre</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Perimeter &amp; Area Land</strong></td><td align="left">Measure rectangles, triangles, trapezoids and circles — or build your own</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Quadrilateral Family Tree</strong></td><td align="left">See how squares, rectangles, rhombuses and kites are all related</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Transversal Lab</strong></td><td align="left">Tilt the transversal and watch all eight angles change together</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Triangle Angle Lab</strong></td><td align="left">Drag the corners and watch the angles always add to 180°</td><td align="center">●●○</td></tr>
+</tbody></table>
+
 
 ### Integers & Algebra
 
-| Game | What you do | Difficulty |
-| :--- | :--- | :--- |
-| **Balance Island** | Balance equations, then race the snakes | ●●○ |
-| **Expression Factory** | Predict what the expression machine outputs | ●○○ |
-| **Integer Adventure** | Cross the autumn map of signed numbers | ●○○ |
-| **Sweet Algebra Garden** | Fruit values, expressions, and fractions | ●○○ |
-| **Elevator Floors** | Ride the elevator through positive and negative floors | ●○○ |
-| **Integer Addition Sprint** | Sixty seconds, endless integer sums, one hot streak | ●○○ |
-| **Integer Inequalities** | Compare integers and find which numbers satisfy an inequality | ●○○ |
-| **Integer Subtraction** | Twelve subtractions — remember, subtracting means adding the opposite | ●○○ |
+<table width="100%">
+<thead><tr><th align="left">Game</th><th align="left">What you do</th><th align="left">Difficulty</th></tr></thead>
+<tbody>
+<tr><td align="left"><strong>Balance Island</strong></td><td align="left">Balance equations, then race the snakes</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Expression Factory</strong></td><td align="left">Predict what the expression machine outputs</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Integer Adventure</strong></td><td align="left">Cross the autumn map of signed numbers</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Sweet Algebra Garden</strong></td><td align="left">Fruit values, expressions, and fractions</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Elevator Floors</strong></td><td align="left">Ride the elevator through positive and negative floors</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Integer Addition Sprint</strong></td><td align="left">Sixty seconds, endless integer sums, one hot streak</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Integer Inequalities</strong></td><td align="left">Compare integers and find which numbers satisfy an inequality</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Integer Subtraction</strong></td><td align="left">Twelve subtractions — remember, subtracting means adding the opposite</td><td align="center">●○○</td></tr>
+</tbody></table>
+
 
 ### Logic & Strategy
 
-| Game | What you do | Difficulty |
-| :--- | :--- | :--- |
-| **Algebra Duel** | Claim four in a row by solving algebra | ●●○ |
-| **Hidden Word: Surah Clues** | Name five surahs to reveal a hidden word | ●○○ |
+<table width="100%">
+<thead><tr><th align="left">Game</th><th align="left">What you do</th><th align="left">Difficulty</th></tr></thead>
+<tbody>
+<tr><td align="left"><strong>Algebra Duel</strong></td><td align="left">Claim four in a row by solving algebra</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Hidden Word: Surah Clues</strong></td><td align="left">Name five surahs to reveal a hidden word</td><td align="center">●○○</td></tr>
+</tbody></table>
+
 
 ### Interactive Labs
 
-| Game | What you do | Difficulty |
-| :--- | :--- | :--- |
-| **Fractal Observatory** | Ten fractals to explore, zoom, and guess | ●●● |
-| **Number Line Lab** | Add integers by jumping along the number line | ●○○ |
-| **Primes Below n** | Slide n and watch the prime list grow, then take the counting challenge | ●○○ |
-| **Sieve of Eratosthenes** | Cross out multiples step by step and watch the primes survive | ●●○ |
-| **Geometry Paint Studio** | Draw with shapes, mirror symmetry and a grid — then save your art | ●○○ |
+<table width="100%">
+<thead><tr><th align="left">Game</th><th align="left">What you do</th><th align="left">Difficulty</th></tr></thead>
+<tbody>
+<tr><td align="left"><strong>Fractal Observatory</strong></td><td align="left">Ten fractals to explore, zoom, and guess</td><td align="center">●●●</td></tr>
+<tr><td align="left"><strong>Number Line Lab</strong></td><td align="left">Add integers by jumping along the number line</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Primes Below n</strong></td><td align="left">Slide n and watch the prime list grow, then take the counting challenge</td><td align="center">●○○</td></tr>
+<tr><td align="left"><strong>Sieve of Eratosthenes</strong></td><td align="left">Cross out multiples step by step and watch the primes survive</td><td align="center">●●○</td></tr>
+<tr><td align="left"><strong>Geometry Paint Studio</strong></td><td align="left">Draw with shapes, mirror symmetry and a grid — then save your art</td><td align="center">●○○</td></tr>
+</tbody></table>
+
 
 ## Run it
 
@@ -147,35 +168,44 @@ Take `index.html` straight from this repository (the *Code* button → *Download
 
 **In the hub**
 
-| Input | Action |
-| :--- | :--- |
-| Click / tap a card | Start that game |
-| Star on a card | Add or remove a favorite |
-| Category chips | Filter by Arithmetic, Geometry, Integers & Algebra, Logic & Strategy, Labs — or Favorites |
-| Sort menu | Default order, name, most played, recently played, favorites first |
-| Search box | Find games by name or description, in English or Persian |
+<table width="100%">
+<thead><tr><th align="left">Input</th><th align="left">Action</th></tr></thead>
+<tbody>
+<tr><td align="left">Click / tap a card</td><td align="left">Start that game</td></tr>
+<tr><td align="left">Star on a card</td><td align="left">Add or remove a favorite</td></tr>
+<tr><td align="left">Category chips</td><td align="left">Filter by Arithmetic, Geometry, Integers &amp; Algebra, Logic &amp; Strategy, Labs — or Favorites</td></tr>
+<tr><td align="left">Sort menu</td><td align="left">Default order, name, most played, recently played, favorites first</td></tr>
+<tr><td align="left">Search box</td><td align="left">Find games by name or description, in English or Persian</td></tr>
+</tbody></table>
+
 
 **In a game**
 
-| Input | Action |
-| :--- | :--- |
-| ⓘ button | How to play this game |
-| Pause / resume | Freeze the game behind the pause veil |
-| Restart | Start the game over |
-| Fullscreen | Give the game the whole screen |
-| ← Hub (or `Esc`) | Back to the arcade |
+<table width="100%">
+<thead><tr><th align="left">Input</th><th align="left">Action</th></tr></thead>
+<tbody>
+<tr><td align="left">ⓘ button</td><td align="left">How to play this game</td></tr>
+<tr><td align="left">Pause / resume</td><td align="left">Freeze the game behind the pause veil</td></tr>
+<tr><td align="left">Restart</td><td align="left">Start the game over</td></tr>
+<tr><td align="left">Fullscreen</td><td align="left">Give the game the whole screen</td></tr>
+<tr><td align="left">← Hub (or <code>Esc</code>)</td><td align="left">Back to the arcade</td></tr>
+</tbody></table>
+
 
 **Keyboard**
 
-| Key | Action |
-| :--- | :--- |
-| `/` | Focus search |
-| `T` | Night / day theme |
-| `L` | English / فارسی |
-| `M` | Sound on / off |
-| `F` | Fullscreen |
-| `?` or `H` | Help & shortcuts |
-| `Esc` | Back to hub / close dialog |
+<table width="100%">
+<thead><tr><th align="left">Key</th><th align="left">Action</th></tr></thead>
+<tbody>
+<tr><td align="left"><code>/</code></td><td align="left">Focus search</td></tr>
+<tr><td align="left"><code>T</code></td><td align="left">Night / day theme</td></tr>
+<tr><td align="left"><code>L</code></td><td align="left">English / فارسی</td></tr>
+<tr><td align="left"><code>M</code></td><td align="left">Sound on / off</td></tr>
+<tr><td align="left"><code>F</code></td><td align="left">Fullscreen</td></tr>
+<tr><td align="left"><code>?</code> or <code>H</code></td><td align="left">Help &amp; shortcuts</td></tr>
+<tr><td align="left"><code>Esc</code></td><td align="left">Back to hub / close dialog</td></tr>
+</tbody></table>
+
 
 **Deep links** — share exactly what you see: `index.html#lang=en&theme=dark&game=algebra-duel` opens Algebra Duel in English at night; `index.html#lang=fa&theme=light&game=sieve` opens the Sieve in Persian by day. The hash updates as you play, without adding history entries.
 
@@ -199,7 +229,8 @@ BaziGah/
 ├── README.FA.md     ← its Persian twin
 ├── PREVIEW.png      ← hero image — English hub
 ├── PREVIEW.FA.png   ← hero image — Persian hub
-└── prompt.md        ← the publishing brief used to create this repository
+├── LICENSE          ← Apache License 2.0
+└── SECURITY.md      ← security policy & legal disclaimer
 ```
 
 Inside, the single file is organised in labelled sections:
@@ -223,9 +254,12 @@ BaziGah makes **no network requests** — and cannot: a strict Content-Security-
 
 One key lives in `localStorage`, on your device, clearable at any time:
 
-| Key | What lives there |
-| :--- | :--- |
-| `bazigah_state_v1` | language, theme, sound & volume, motion, favorites, and per-game records (plays, wins, best score, last played) |
+<table width="100%">
+<thead><tr><th align="left">Key</th><th align="left">What lives there</th></tr></thead>
+<tbody>
+<tr><td align="left"><code>bazigah_state_v1</code></td><td align="left">language, theme, sound &amp; volume, motion, favorites, and per-game records (plays, wins, best score, last played)</td></tr>
+</tbody></table>
+
 
 The only file BaziGah ever produces is your own artwork, when you press save in the Geometry Paint Studio (`bazigah-art.png`, downloaded locally).
 
@@ -263,3 +297,9 @@ Because an arcade you cannot open is not an arcade. One file, no build, no serve
 
 - **[Vazirmatn](https://github.com/rastikerdar/vazirmatn)** by Saber Rastikerdar — the single voice of BaziGah, Persian and Latin alike.
 - **Eratosthenes**, whose sieve still sorts the primes; and every teacher who ever turned a worksheet into a game.
+
+## License
+
+BaziGah is released under the [Apache License 2.0](LICENSE). The
+[security policy](SECURITY.md) supplements its warranty and liability
+terms; report vulnerabilities through the repository's Issues tab.
