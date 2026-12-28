@@ -25,6 +25,13 @@ BaziGah (بازی‌گاه — “house of play”) packs twenty-seven bite-size
 
 *Bazi* is play, *gah* is a place — بازی‌گاه is the place where play lives. Its emblem is the north star in a hexagon: the fixed point of the arcade, with every game orbiting it in the same ink-outlined, frosted-glass style, in English and Persian, night and day.
 
+
+## Dark & light
+
+Both themes, side by side — your choice, remembered.
+
+<p align="center"><img src="PREVIEW-THEMES.png" alt="Dark and light themes" width="100%"></p>
+
 ## Why an arcade in a single file?
 
 A game collection usually drags an ecosystem behind it: a store, an account, a framework, a server for scores — and the day any of those dies, the games die with it. BaziGah takes the opposite bet: one file, checked into git, that *is* the arcade.
