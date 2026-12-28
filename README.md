@@ -165,7 +165,7 @@ Take `index.html` straight from this repository (the *Code* button → *Download
 
 ## Usage
 
-<table>
+<table width="100%">
 <tr><th align="center">English — LTR</th><th align="center">فارسی — RTL</th></tr>
 <tr>
 <td align="center"><img src="PREVIEW.png" alt="BaziGah hub in English" width="100%"></td>
