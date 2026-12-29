@@ -8,7 +8,7 @@ English | [فارسی](README.FA.md)
 
 BaziGah (بازی‌گاه — “house of play”) packs twenty-seven bite-size math adventures into one ~493 KiB `index.html`: algebra duels and balance islands, angle detectives and geometry flights, prime sieves, a fractal observatory, a paint studio and more. There is no build step, no dependency, no account and no tracking — the fonts, sounds, artwork and every game travel inside the file, so it runs forever from a double-click: on a desktop, on a phone, from a USB stick, in airplane mode.
 
-**v5 · 27 games · ≈493 KiB**
+**V6 · 27 games · ≈493 KiB**
 
 [![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy--permissions)
 [![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#run-it)
@@ -236,6 +236,8 @@ BaziGah/
 ├── README.FA.md     ← its Persian twin
 ├── PREVIEW.png      ← hero image — English hub
 ├── PREVIEW.FA.png   ← hero image — Persian hub
+├── PREVIEW-THEMES.png    ← night / day themes — English
+├── PREVIEW-THEMES.FA.png ← night / day themes — Persian
 ├── LICENSE          ← Apache License 2.0
 └── SECURITY.md      ← security policy & legal disclaimer
 ```

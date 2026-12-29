@@ -430,14 +430,26 @@ const store={
   save(){try{localStorage.setItem(LS_KEY,JSON.stringify(state))}catch(e){}}
 };
 const saved=store.load();
+/* stored state is untrusted input: keep only well-typed values so a corrupt
+   or hand-edited localStorage entry can never break rendering */
+const _num=v=>typeof v==='number'&&isFinite(v)&&v>0?v:0;
+function cleanRecords(r){
+  const o={};
+  if(r&&typeof r==='object'&&!Array.isArray(r))
+    for(const id of Object.keys(r)){
+      const x=r[id];
+      if(x&&typeof x==='object')o[id]={plays:_num(x.plays),wins:_num(x.wins),best:_num(x.best),last:_num(x.last)};
+    }
+  return o;
+}
 const state={
   lang:saved.lang==='fa'?'fa':'en',
   theme:saved.theme==='light'?'light':'dark',
   sound:saved.sound!==false,
-  volume:typeof saved.volume==='number'?saved.volume:.7,
+  volume:typeof saved.volume==='number'&&isFinite(saved.volume)?Math.min(1,Math.max(0,saved.volume)):.7,
   motion:saved.motion!==false,
-  favs:Array.isArray(saved.favs)?saved.favs:[],
-  records:saved.records&&typeof saved.records==='object'?saved.records:{},
+  favs:Array.isArray(saved.favs)?saved.favs.filter(x=>typeof x==='string'):[],
+  records:cleanRecords(saved.records),
   cat:'all',sort:'default',query:'',game:null,paused:false
 };
 (function applyHash(){
