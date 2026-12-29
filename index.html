@@ -437,6 +437,7 @@ function cleanRecords(r){
   const o={};
   if(r&&typeof r==='object'&&!Array.isArray(r))
     for(const id of Object.keys(r)){
+      if(id==='__proto__'||id==='constructor'||id==='prototype')continue;
       const x=r[id];
       if(x&&typeof x==='object')o[id]={plays:_num(x.plays),wins:_num(x.wins),best:_num(x.best),last:_num(x.last)};
     }
