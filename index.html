@@ -693,6 +693,7 @@ function makeApi(game){
     setStatus(s){$('#statusPill').textContent=s;$('#live').textContent=s},
     addScore(n){score+=n;api.setStatus(T('Score','امتیاز')+' '+fmt(score));return score},
     getScore(){return score},
+    newRun(){score=0;finished=false},
     finish(sc,max){
       if(finished)return;finished=true;
       const won=max>0&&sc>=max*.6;
@@ -722,6 +723,7 @@ function makeApi(game){
   return api;
 }
 function runQuiz(api,root,opts,isInput){
+  api.newRun();
   const rounds=opts.rounds||10;
   let i=0,correct=0,locked=false;
   root.innerHTML='';
@@ -1235,6 +1237,7 @@ window.addEventListener('hashchange',()=>{
         });
       }
       function reset() {
+        A.newRun();
         board = new Array(N * N).fill(0); turn = 1; over = false; busy = false;
         cellKind = A.shuffle([0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2]);
         cellKind[12] = 2;
@@ -1398,7 +1401,7 @@ window.addEventListener('hashchange',()=>{
           : A.t('The robot reached square 30 first. Balance another equation and try again!', 'ربات زودتر به خانهٔ ۳۰ رسید. یک معادلهٔ دیگر متعادل کن و دوباره تلاش کن!');
         q.innerHTML = '<div class="center"><div class="big-q">' + msg + '</div>' +
           '<button type="button" class="btn btn-primary again-btn">' + A.t('Play Again', 'بازی دوباره') + '</button></div>';
-        A.listen(q.querySelector('.again-btn'), 'click', function () { solved = 0; score = 0; newEq(); renderBalance(); });
+        A.listen(q.querySelector('.again-btn'), 'click', function () { A.newRun(); solved = 0; score = 0; newEq(); renderBalance(); });
         A.setStatus(msg);
         if (winner === 0) { A.sound('win'); A.confetti(); score = A.addScore(30); }
         A.finish(Math.min(score, 100), 100);
@@ -1644,7 +1647,7 @@ window.addEventListener('hashchange',()=>{
             '<button type="button" class="btn btn-ghost retry-btn">' + A.t('Replay Stage', 'تکرار مرحله') + '</button></div></div>';
           if (correct >= 4) { A.sound('win'); A.confetti(); } else A.sound('flip');
           A.addScore(correct * 10);
-          if (allDone) A.finish(leaves * 10, 240);
+          if (allDone) { A.newRun(); A.finish(leaves * 10, 240); }
           var nb = area.querySelector('.next-btn');
           if (nb) A.listen(nb, 'click', function () { playStage(stage + 1); });
           A.listen(area.querySelector('.map-btn'), 'click', showMap);
@@ -1846,6 +1849,7 @@ window.addEventListener('hashchange',()=>{
         showStart(msg);
       }
       function start() {
+        A.newRun();
         A.sound('click');
         timeLeft = 60; correct = 0; attempted = 0; streak = 0; playing = true;
         chal.innerHTML = '<div class="hud-row"><span class="stat">' + A.t('Time', 'زمان') + ' <b class="time-lbl dir-ltr"></b></span>' +
@@ -1964,6 +1968,7 @@ window.addEventListener('hashchange',()=>{
       }
       function start() {
         if (!tables().length) { A.toast(A.t('Choose at least one table.', 'دست‌کم یک جدول انتخاب کن.')); return; }
+        A.newRun();
         A.sound('click');
         setup.hidden = true; play.hidden = false;
         timeLeft = 60; correct = 0; attempted = 0; streak = 0; bestStreak = 0; playing = true;
@@ -2121,6 +2126,7 @@ window.addEventListener('hashchange',()=>{
         A.setStatus(A.t('Hidden word revealed: ' + word, 'واژهٔ پنهان آشکار شد: ' + word));
       }
       function reset() {
+        A.newRun();
         order = A.shuffle([0, 1, 2, 3, 4]);
         idx = 0; score = 0; revealed = [null, null, null, null, null];
         A.sound('click'); ask();
@@ -2412,6 +2418,7 @@ window.addEventListener('hashchange',()=>{
 
       /* --- guess challenge --- */
       function startChallenge() {
+        A.newRun();
         challenge = { round: 0, score: 0, total: 5, busy: false };
         typeSel.disabled = true;
         A.sound('click');
@@ -2577,6 +2584,7 @@ registerGame({
   mount(root, A) {
     let targets, round, remaining, leaves, score, maxScore, mistakes, locked;
     function newGame() {
+      A.newRun();
       targets = [];
       while (targets.length < 4) {
         const k = A.rand(3, 4);
@@ -2689,7 +2697,7 @@ registerGame({
   mount(root, A) {
     const ROUNDS = 8;
     let round, score, a, b, pos, answered;
-    function newGame() { round = 0; score = 0; startRound(); }
+    function newGame() { A.newRun(); round = 0; score = 0; startRound(); }
     function startRound() {
       a = A.rand(-5, 5);
       do { b = A.rand(-6, 6); } while (b === 0 || a + b < -5 || a + b > 5);
@@ -2800,6 +2808,7 @@ registerGame({
       A.listen(root.querySelector('#ia-start'), 'click', () => { A.sound('click'); newGame(); });
     }
     function newGame() {
+      A.newRun();
       score = 0; streak = 0; best = 0; answered = 0; correct = 0; timeLeft = 60; playing = true;
       nextQ();
       A.every(250, () => {
@@ -2892,7 +2901,7 @@ registerGame({
     function bindTabs() {
       root.querySelectorAll('[data-mode]').forEach(btn => A.listen(btn, 'click', () => {
         mode = btn.dataset.mode; A.sound('flip');
-        if (mode === 'challenge') { round = 0; score = 0; nextChallenge(); } else renderExplore();
+        if (mode === 'challenge') { A.newRun(); round = 0; score = 0; nextChallenge(); } else renderExplore();
       }));
     }
     function lineHTML(x, y, clickable, showDest) {
@@ -2981,7 +2990,7 @@ registerGame({
         + '<div class="row center gap"><button class="btn btn-primary" id="nl-again">' + A.t('Play again', 'بازی دوباره') + '</button>'
         + '<button class="btn" id="nl-explore">' + A.t('Explore', 'کاوش آزاد') + '</button></div></div></div>';
       bindTabs();
-      A.listen(root.querySelector('#nl-again'), 'click', () => { round = 0; score = 0; nextChallenge(); });
+      A.listen(root.querySelector('#nl-again'), 'click', () => { A.newRun(); round = 0; score = 0; nextChallenge(); });
       A.listen(root.querySelector('#nl-explore'), 'click', () => { mode = 'explore'; renderExplore(); });
     }
     renderExplore();
@@ -3141,6 +3150,7 @@ registerGame({
       A.listen(root.querySelector('#pq-start'), 'click', () => { A.sound('click'); newGame(); });
     }
     function newGame() {
+      A.newRun();
       score = 0; streak = 0; best = 0; answered = 0; correct = 0; timeLeft = 45; playing = true;
       nextQ();
       A.every(250, () => {
@@ -3236,7 +3246,7 @@ registerGame({
     function bindTabs() {
       root.querySelectorAll('[data-mode]').forEach(btn => A.listen(btn, 'click', () => {
         mode = btn.dataset.mode; A.sound('flip');
-        if (mode === 'challenge') { round = 0; score = 0; nextChallenge(); } else renderExplore();
+        if (mode === 'challenge') { A.newRun(); round = 0; score = 0; nextChallenge(); } else renderExplore();
       }));
     }
     function listHTML(limit) {
@@ -3318,7 +3328,7 @@ registerGame({
         + '<div class="row center gap"><button class="btn btn-primary" id="pb-again">' + A.t('Play again', 'بازی دوباره') + '</button>'
         + '<button class="btn" id="pb-explore">' + A.t('Explore', 'کاوش آزاد') + '</button></div></div></div>';
       bindTabs();
-      A.listen(root.querySelector('#pb-again'), 'click', () => { round = 0; score = 0; nextChallenge(); });
+      A.listen(root.querySelector('#pb-again'), 'click', () => { A.newRun(); round = 0; score = 0; nextChallenge(); });
       A.listen(root.querySelector('#pb-explore'), 'click', () => { mode = 'explore'; renderExplore(); });
     }
     renderExplore();
@@ -3340,6 +3350,7 @@ registerGame({
     const COLORS = ['var(--primary)', 'var(--secondary)', 'var(--tertiary)', 'var(--accent2)'];
     let step, crossed, playing, speed, challengeStage, score;
     function newGame() {
+      A.newRun();
       step = 0; crossed = {}; playing = false; speed = 900; challengeStage = 0; score = 0;
       render('');
     }
@@ -3510,6 +3521,7 @@ function textOpts(A, correct, wrongs) {
 
 /* generic bilingual quiz runner with feedback, restart and honest scoring */
 function runQuiz(A, root, cfg) {
+  A.newRun();
   var i = 0, score = 0;
   function show() {
     root.innerHTML = '';
@@ -3521,7 +3533,7 @@ function runQuiz(A, root, cfg) {
       done.appendChild(h('p', '', A.t('Score: ', 'امتیاز: ') + '<b>' + ltr(A.fmt(score) + ' / ' + A.fmt(cfg.rounds * 10)) + '</b>'));
       if (cfg.endHTML) done.appendChild(h('div', '', cfg.endHTML(A, score)));
       var again = h('button', 'btn btn-primary', A.t('Play again', 'دوباره بازی کن'));
-      A.listen(again, 'click', function () { A.sound('click'); i = 0; score = 0; show(); });
+      A.listen(again, 'click', function () { A.sound('click'); A.newRun(); i = 0; score = 0; show(); });
       done.appendChild(again);
       root.appendChild(done);
       if (pct >= 60) { A.sound('win'); A.confetti(); }
@@ -4312,12 +4324,15 @@ registerGame({
             A.toast(A.t('Crystal earned at station ', 'بلور ایستگاه ') + A.fmt(idx + 1) + ' ◆');
           }
           refreshChips(idx);
-          if (done.every(Boolean) && !finished) {
-            finished = true;
-            A.confetti(); A.sound('win');
+          if (done.every(Boolean)) {
+            if (!finished) {
+              finished = true;
+              A.confetti(); A.sound('win');
+              A.toast(A.t('All six crystals collected — flight complete!',
+                'هر شش بلور جمع شد؛ پرواز کامل شد!'));
+            }
+            A.newRun();
             A.finish(best.reduce(function (s, v) { return s + v; }, 0), 240);
-            A.toast(A.t('All six crystals collected — flight complete!',
-              'هر شش بلور جمع شد؛ پرواز کامل شد!'));
           }
         }
       });
