@@ -21,7 +21,7 @@
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features-fa)
 [![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
 
-**▶ [بازی آنلاین](https://polaris-void.github.io/BaziGah/#lang=fa)** · **⬇ [دانلود BaziGah.html (نسخهٔ ۵)](https://github.com/Polaris-Void/BaziGah/releases/download/v5/BaziGah.html)** · [هر ۲۷ بازی](#games-fa) · [ویژگی‌ها](#features-fa) · [اجرا](#run-fa)
+**▶ [بازی آنلاین](https://polaris-void.github.io/BaziGah/#lang=fa)** · **⬇ [دانلود BaziGah.html (نسخهٔ ۶)](https://github.com/Polaris-Void/BaziGah/releases/download/V6/BaziGah.html)** · [هر ۲۷ بازی](#games-fa) · [ویژگی‌ها](#features-fa) · [اجرا](#run-fa)
 
 </div>
 
@@ -171,7 +171,7 @@
 <details>
 <summary>بدون نصب — مسیر ده‌ثانیه‌ای</summary>
 
-`index.html` را مستقیم از همین ریپازیتوری بردارید (دکمهٔ *Code* ← *Download ZIP*، فایل `BaziGah.html` از ریلیز **v5**، یا ذخیرهٔ فایل raw)، دابل‌کلیک کنید و بازی شروع می‌شود. بعد از افتادن فایل روی دستگاه، دیگر هیچ اتصالی لازم نیست — بازی‌ها، فونت‌ها و صداها همراهش سفر می‌کنند. مستقیم از `file://`، از روی فلش یا روی گوشی هم اجرا می‌شود.
+`index.html` را مستقیم از همین ریپازیتوری بردارید (دکمهٔ *Code* ← *Download ZIP*، فایل `BaziGah.html` از ریلیز **V6**، یا ذخیرهٔ فایل raw)، دابل‌کلیک کنید و بازی شروع می‌شود. بعد از افتادن فایل روی دستگاه، دیگر هیچ اتصالی لازم نیست — بازی‌ها، فونت‌ها و صداها همراهش سفر می‌کنند. مستقیم از `file://`، از روی فلش یا روی گوشی هم اجرا می‌شود.
 </details>
 
 <a name="usage-fa"></a>

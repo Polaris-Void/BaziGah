@@ -17,7 +17,7 @@ BaziGah (بازی‌گاه — “house of play”) packs twenty-seven bite-size
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
-**▶ [Play online](https://polaris-void.github.io/BaziGah/)** · **⬇ [Download BaziGah.html (v5)](https://github.com/Polaris-Void/BaziGah/releases/download/v5/BaziGah.html)** · [The 27 games](#the-27-games) · [Features](#features) · [Run it](#run-it)
+**▶ [Play online](https://polaris-void.github.io/BaziGah/)** · **⬇ [Download BaziGah.html (V6)](https://github.com/Polaris-Void/BaziGah/releases/download/V6/BaziGah.html)** · [The 27 games](#the-27-games) · [Features](#features) · [Run it](#run-it)
 
 </div>
 
@@ -160,7 +160,7 @@ Three ways, in order of simplicity:
 <details>
 <summary>No install — the ten-second path</summary>
 
-Take `index.html` straight from this repository (the *Code* button → *Download ZIP*, the `BaziGah.html` asset from the **v5** release, or save the raw file), double-click it, and you are playing. No internet connection is needed after the file is on your machine — the games, fonts and sounds travel inside it. It also runs from `file://`, off a USB stick, or on a phone.
+Take `index.html` straight from this repository (the *Code* button → *Download ZIP*, the `BaziGah.html` asset from the **V6** release, or save the raw file), double-click it, and you are playing. No internet connection is needed after the file is on your machine — the games, fonts and sounds travel inside it. It also runs from `file://`, off a USB stick, or on a phone.
 </details>
 
 ## Usage
