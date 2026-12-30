@@ -307,7 +307,7 @@ html[dir="rtl"] .switch.on i{transform:translateX(-27px)}
   opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s var(--ease);
 }
 #toast.on{opacity:1;transform:none}
-#confetti{position:fixed;inset:0;z-index:140;pointer-events:none}
+#confetti{position:fixed;inset:0;width:100%;height:100%;z-index:140;pointer-events:none}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:640px){
   .topbar{flex-wrap:wrap}
@@ -320,7 +320,16 @@ html[dir="rtl"] .switch.on i{transform:translateX(-27px)}
   .card h3{font-size:16.5px}.card p{font-size:13px}
   .stat{min-width:74px;padding:6px 10px}.stat b{font-size:18px}
   .topbar{gap:6px;padding:7px}
-  .searchbox{padding:0 9px}.searchbox input{font-size:14.5px}
+  .searchbox{padding:0 9px}
+}
+@media(pointer:coarse){.select{font-size:16px}}
+@media(max-width:400px){
+  .topbar{gap:5px}
+  .brand{gap:7px;padding:2px}
+  .brand svg{width:36px;height:36px}
+  .brand .bname{font-size:17.5px}
+  .icon-btn{width:38px;height:38px}
+  .icon-btn.wide{width:auto;padding:0 9px}
 }
 </style>
 </head>
@@ -2729,7 +2738,7 @@ registerGame({
           + '</div>';
       }
       const liftTop = (5 - pos) * 9.09;
-      return '<div class="panel" style="position:relative;height:min(56vh,440px);min-height:330px;overflow:hidden;padding:0">'
+      return '<div class="panel" style="position:relative;height:min(56vh,440px);height:min(56dvh,440px);min-height:330px;overflow:hidden;padding:0">'
         + floors
         + '<div id="if-lift" style="position:absolute;inset-inline-end:8%;top:' + liftTop + '%;height:9.09%;width:64px;display:flex;align-items:center;justify-content:center;transition:top .55s cubic-bezier(.34,1.4,.64,1)">'
         + '<svg viewBox="0 0 48 48" width="44" height="44"><rect x="6" y="4" width="36" height="40" rx="6" fill="var(--secondary)" stroke="var(--outline)" stroke-width="3"/><circle cx="24" cy="17" r="6" fill="var(--card)" stroke="var(--outline)" stroke-width="2.5"/><path d="M14 40c2-7 6-10 10-10s8 3 10 10" fill="var(--card)" stroke="var(--outline)" stroke-width="2.5"/></svg>'
