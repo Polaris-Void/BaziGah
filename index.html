@@ -331,6 +331,14 @@ html[dir="rtl"] .switch.on i{transform:translateX(-27px)}
   .icon-btn{width:38px;height:38px}
   .icon-btn.wide{width:auto;padding:0 9px}
 }
+
+/* universal: visible keyboard focus on search + real touch targets */
+.searchbox:focus-within{outline:3px solid var(--accent,#f5c518);outline-offset:2px}
+@media(pointer:coarse){
+  .icon-btn{min-width:44px;min-height:44px}
+  .fav{width:44px;height:44px}
+}
+
 </style>
 </head>
 <body>
