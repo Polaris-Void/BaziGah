@@ -6,9 +6,9 @@ English | [فارسی](README.FA.md)
 
 **A pocket arcade of 27 math games in a single HTML file — English & Persian, night & day, 100% offline.**
 
-BaziGah (بازی‌گاه — “house of play”) packs twenty-seven bite-size math adventures into one ~493 KiB `index.html`: algebra duels and balance islands, angle detectives and geometry flights, prime sieves, a fractal observatory, a paint studio and more. There is no build step, no dependency, no account and no tracking — the fonts, sounds, artwork and every game travel inside the file, so it runs forever from a double-click: on a desktop, on a phone, from a USB stick, in airplane mode.
+BaziGah (بازی‌گاه — “house of play”) packs twenty-seven bite-size math adventures into one ~494 KiB `index.html`: algebra duels and balance islands, angle detectives and geometry flights, prime sieves, a fractal observatory, a paint studio and more. There is no build step, no dependency, no account and no tracking — the fonts, sounds, artwork and every game travel inside the file, so it runs forever from a double-click: on a desktop, on a phone, from a USB stick, in airplane mode.
 
-**V6 · 27 games · ≈493 KiB**
+**V6 · 27 games · ≈494 KiB**
 
 [![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy--permissions)
 [![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#run-it)
@@ -231,7 +231,7 @@ Take `index.html` straight from this repository (the *Code* button → *Download
 
 ```
 BaziGah/
-├── index.html       ← the whole arcade (~493 KiB — 27 games, fonts and sounds embedded, runs offline)
+├── index.html       ← the whole arcade (~494 KiB — 27 games, fonts and sounds embedded, runs offline)
 ├── README.md        ← this file (English)
 ├── README.FA.md     ← its Persian twin
 ├── PREVIEW.png      ← hero image — English hub
